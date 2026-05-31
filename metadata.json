@@ -1,0 +1,6 @@
+{
+  "name": "Presentación: IA en Software",
+  "description": "Presentación interactiva sobre Aprendizaje Automático para la Predicción de Fallos en Software, enfocada en competencias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
